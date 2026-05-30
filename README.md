@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi 👋, I'm Muhammad Hammad Durrani
 
-<!--
-**mhammaddurrani/mhammaddurrani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Data Science & Data Engineering Student  
+📊 Machine Learning Enthusiast | Python | SQL | AI Systems  
+🌍 Passionate about turning data into real-world solutions  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 About Me
+- 🎓 Final-year Data Science student  
+- 🔭 Currently working on Machine Learning & Data Engineering projects  
+- 🧠 Learning scalable data pipelines & AI systems  
+- 💡 Interested in real-world problem solving using data  
+
+---
+
+## ⚙️ Tech Stack
+
+**Languages:**  
+Python | SQL  
+
+**Data Science & ML:**  
+Pandas | NumPy | Scikit-Learn | TensorFlow  
+
+**Data Engineering:**  
+ETL | Apache Spark | Airflow (basic)  
+
+**Tools:**  
+Git | GitHub | Jupyter | VS Code  
+
+---
+
+## 📌 Featured Projects
+- 📊 Customer Churn Prediction (Machine Learning)
+- 📈 Sales Data Analysis Dashboard (Python + Pandas)
+- 🔗 ETL Pipeline Project (Data Engineering)
+- 🤖 Basic AI Model Deployment
+
+---
+
+## 📫 Connect With Me
+- Email: m.hammaddurrani8@gmail.com 
+- LinkedIn: https://linkedin.com/in/muhammadhammaddurrani
