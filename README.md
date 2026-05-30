@@ -1,5 +1,6 @@
-# Hi there
-## Muhammad Hammad Durrani
+## Hi, I'm Hammad 👋
+
+### Domains I work in:
 
 Data Science · Data Engineering · ML Engineering
 
