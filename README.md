@@ -1,5 +1,5 @@
-### Hi there
-# Muhammad Hammad Durrani
+# Hi there
+## Muhammad Hammad Durrani
 
 Data Science · Data Engineering · ML Engineering
 
